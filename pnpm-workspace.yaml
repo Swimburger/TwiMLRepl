@@ -5,6 +5,10 @@ allowBuilds:
   esbuild: true
   workerd: true
 
+overrides:
+  dompurify: 3.5.0
+  ws: 8.23.1
+
 # These exact versions were reviewed as part of the Cloudflare migration.
 # Keep the release-age quarantine enabled for every future dependency update.
 minimumReleaseAgeExclude:
