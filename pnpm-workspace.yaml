@@ -6,8 +6,8 @@ allowBuilds:
   workerd: true
 
 overrides:
-  dompurify: 3.5.0
-  ws: 8.23.1
+  dompurify: 3.5.1
+  ws: 8.23.2
 
 # These exact versions were reviewed as part of the Cloudflare migration.
 # Keep the release-age quarantine enabled for every future dependency update.
